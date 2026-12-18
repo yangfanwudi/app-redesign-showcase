@@ -5,8 +5,8 @@
 - **Skill 工作流**：[SKILL.md](./SKILL.md)
 - **标杆案例**：简约版学习通（课前签到、跨课 DDL、消息去噪）
 
-![深浅色合集展示](./assets/00_合集展示_深浅对比_Showcase.png)
-![核心 4 屏展示](./assets/00_合集展示_核心4屏_Light.png)
+![深浅色合集展示](https://cdn.jsdelivr.net/gh/yangfanwudi/app-redesign-showcase@06b9c99ccc83b552565660eab97dc2b7a4ee1a9a/assets/00_%E5%90%88%E9%9B%86%E5%B1%95%E7%A4%BA_%E6%B7%B1%E6%B5%85%E5%AF%B9%E6%AF%94_Showcase.png)
+![核心 4 屏展示](https://cdn.jsdelivr.net/gh/yangfanwudi/app-redesign-showcase@06b9c99ccc83b552565660eab97dc2b7a4ee1a9a/assets/00_%E5%90%88%E9%9B%86%E5%B1%95%E7%A4%BA_%E6%A0%B8%E5%BF%834%E5%B1%8F_Light.png)
 
 ## 目录结构
 
